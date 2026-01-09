@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (never commit)
+data/*
+
+# Models (optionnel : commit si tu veux fournir un checkpoint)
+models/*.pkl
+
+# Results (keep key artifacts)
+results/*
+!results/metrics.json
+!results/alpha_grid.json
+!results/gamma_grid.json
+!results/comparison_bar.png
+
+# OS
+.DS_Store
+Thumbs.db
